@@ -53,7 +53,7 @@ compose-config:
   extends: .checks
   stage: checks
   needs: []
-  image: docker:29.10.0-cli@sha256:34507eb5069d8be82c95dd3b6987d4250fd5fee49b82e2509b7d7a7030740d6d
+  image: docker:29.10.1-cli@sha256:960ff7847fdf81be967b26b92fb38d89a2c887452d9c4e235e82b39737183967
   script:
     - cp .env.example .env
     - docker compose config --quiet
@@ -109,7 +109,7 @@ hadolint:
   stage: checks
   needs: []
   image:
-    name: hadolint/hadolint:v2.15.1-alpine@sha256:a1d49ae1a4e83c1dbad26b8c1ad7588c8bd1e04f4866b34ad3cac50335198552
+    name: hadolint/hadolint:v2.16.1-alpine@sha256:852e4609764fec1b365d00938c39b88e985ed0cee41232a0a7650806f785965c
     entrypoint: [""]
   script:
     - hadolint --failure-threshold style Dockerfile
