@@ -8,6 +8,8 @@ All notable changes to trash-watch are documented here. The format follows
 
 ### Changed
 
+- Renovate may open its weekly updates during the whole of Monday instead of only before 06:00
+  America/Chicago, a window its runs could miss.
 - Renovate now merges its pull requests by itself, major updates included, once every required check has
   passed and the new version is 3 days old (docs/dependencies.md); only the fuzz workflow's Python version
   stays held back.

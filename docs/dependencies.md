@@ -49,9 +49,9 @@ To update a pinned Python dependency, edit the `.in` file if needed and run
 
 ## Tracking dependencies
 
-- **Renovate** ([`renovate.json`](../renovate.json)) checks weekly (Mondays, before 6am Central) for new
-  versions of the base image, the Python packages and the GitHub Actions, and opens a pull request for each.
-  Dependabot alerts are on.
+- **Renovate** ([`renovate.json`](../renovate.json)) checks weekly (all of Monday, Central time: it runs only every few
+  hours, so a shorter window can pass without a run) for new versions of the base image, the Python packages and the
+  GitHub Actions, and opens a pull request for each. Dependabot alerts are on.
 - **Dependency review** ([`.github/workflows/dependency-review.yml`](../.github/workflows/dependency-review.yml))
   blocks a pull request that adds or changes a dependency with a known vulnerability of moderate severity or
   higher, or with a license outside the allowlist.
